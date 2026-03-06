@@ -1,0 +1,21 @@
+# Ignore crawler queue state files
+/tmp/*
+!/tmp/.gitkeep
+
+# Ignore debug logs
+debug.log
+*.log
+
+# Ignore generated sitemaps and CSVs (if saved locally)
+sitemap*.xml
+urls.csv
+sitemaps.zip
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
